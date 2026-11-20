@@ -23,4 +23,4 @@ Future Scope
 Voice-based interaction
 Multilingual support
 Integration with college database
-Mobile application development# AI-power-campus-assistant-
+Mobile application development AI-power-campus-assistant-
